@@ -4,8 +4,8 @@
 class ClaudeRelay < Formula
   desc "Use several Claude subscriptions as one: account failover and session migration"
   homepage "https://github.com/guedesdiogo/claude-relay"
-  url "https://github.com/guedesdiogo/claude-relay/archive/refs/tags/v2.3.6.tar.gz"
-  sha256 "bfaa4ceab766ea911de5361174bccd1d0ae473e9315037a9c5cd099e59cd494d"
+  url "https://github.com/guedesdiogo/claude-relay/archive/refs/tags/v2.3.7.tar.gz"
+  sha256 "42c2fadd154662421eadfedeb16a58f754e294ad0984415df96915ed518f4ebf"
   license "MIT"
   head "https://github.com/guedesdiogo/claude-relay.git", branch: "main"
 
